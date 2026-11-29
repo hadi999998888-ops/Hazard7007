@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #07080a;
+}
+
+button,
+[role="button"] {
+  cursor: pointer;
+}
